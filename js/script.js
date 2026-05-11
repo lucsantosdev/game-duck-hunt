@@ -73,9 +73,9 @@ function moveDucks() {
             duck.x -= duck.velocityX
             duck.velocityX *= -1
             if (duck.velocityX < 0) {
-                duck.image.src = duckImageNames[0] // left
+                duck.image.src = "../assets/images/" + duckImageNames[0] // left
             } else {
-                duck.image.src = duckImageNames[1] // right
+                duck.image.src = "../assets/images/" + duckImageNames[1] // right
             }
         }
         duck.y += duck.velocityY
